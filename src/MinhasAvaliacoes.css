@@ -1,0 +1,7 @@
+.fotofilme {
+  width: 150px;
+  height: 220px;
+  object-fit: contain; /* mostra a imagem inteira, sem cortar */
+  border-radius: 4px;
+  background-color: #000; /* opcional: fundo caso sobre espaço */
+}
